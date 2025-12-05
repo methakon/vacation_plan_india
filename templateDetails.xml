@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<mosinstall type="template" version="1.0.0">
+<name>Vacation plan india(pi)</name>
+<creationDate>02/24/09</creationDate>
+<author>Swarna Sekhar Dhar</author>
+<copyright>GNU/GPL</copyright>
+<authorEmail>bapay.9@gmail.com</authorEmail>
+ <copyright>Copyright 2009-2010 - Paisoft.net</copyright>
+<authorUrl>http://www.paisoft.net</authorUrl>
+<version>1.1</version>
+<description>
+Paisoft has arrived in the running and flushed IT battle field with its pure but bold knowledge impetus and exhilarated, anxious will-force to win a specific but distinguished and splendid realm in current Asian and international IT-outsourcing business planet. We have chosen a strategic global model that are of premium quality products to our clients at affordable prices and we are also committed towards building lasting partnerships with our clients by ensuring satisfaction and success.
+</description>
+<files>
+		<filename>index.php</filename>
+		<filename>template_thumbnail.png</filename>
+		<filename>templateDetails.xml</filename>
+		<filename>index.html</filename>
+</files>
+
+		<css>
+			<filename>css/template_css.css</filename>
+			<filename>css/index.html</filename>
+		</css>
+		<images>
+				<filename>images/belowheader.jpg</filename>
+				<filename>images/header.jpg</filename>
+				<filename>images/sideform2.jpg</filename>
+				<filename>images/taj.jpg</filename>
+				<filename>images/top.jpg</filename>
+				<filename>images/belowtaj.jpg</filename>
+				<filename>images/footer.jpg</filename>
+				<filename>images/sideheader.jpg</filename>
+				<filename>images/bottomrow.jpg</filename>
+				<filename>images/ompheader.jpg</filename>
+				<filename>images/index.html</filename>
+		</images>
+
+<positions>
+                <position>top</position>
+                <position>left</position>
+                <position>user1</position>
+                <position>advrt1</position>
+                <position>user2</position>
+                <position>bottom</position>
+                <position>footer</position>
+                
+</positions>
+
+</mosinstall>

@@ -1,0 +1,180 @@
+body
+{
+	background-color:#FFFFFF;
+	font-size:12px;
+	font-family:Arial;
+	
+}
+#content_border
+{
+width:902px;
+padding:1px;
+border:outset #999999 solid thin;
+}
+#contenttop
+{
+
+}
+#holderdiv
+{
+width:1000px;
+}
+#holdertable 
+{
+width:900px;
+padding:0px;
+margin:0px;
+}
+#logotd
+{
+background-image:url(../images/header.jpg);
+background-repeat:no-repeat;
+height:95px;
+width:900px;
+overflow:hidden;
+vertical-align:middle;
+}
+
+#menubartd
+{
+background-image:url(../images/belowheader.jpg);
+background-repeat:no-repeat;
+overflow:hidden;
+height:58px;
+}
+#sideleftbar
+{
+vertical-align:top;
+width:200px;
+}
+#sideleftbar .moduletable
+{
+width:200px;
+margin:0px;
+padding:0px;
+border:#666666 thin solid;
+}
+#centermenubar
+{
+background-image:url(../images/sideform2.jpg);
+background-repeat:repeat-y;
+width:244px;
+height:299px;
+}
+
+/*bottom menu*/
+#footer a
+{
+text-decoration:none;
+padding-right:20px;
+color:#FFFFFF;
+}
+#footer a::after
+{
+content: "|";
+padding-left:20px;
+}
+#footer
+{
+font-size:12px;
+padding-left:20px;
+
+}
+/*Top menu*/
+#smenubar  a
+{
+text-decoration:none;
+padding-right:20px;
+
+
+color:#FFFFFF;
+}
+#smenubar  a::after
+{
+content: "|";
+padding-left:32px;
+}
+#smenubar,#footertd
+{
+padding-left:120px;
+font-size:12px;
+width:900px;
+}
+
+#centerbody .moduletable
+{
+		
+		width:700px;
+		
+}
+
+
+
+/*default menu style  main level*/
+.mainlevel
+{
+padding:10px;
+text-decoration:none;
+color:#FFFFFF;
+}
+
+
+#centermenubar  .mainlevel
+{
+
+text-decoration:none;
+color:#000000;
+padding-top:10px;
+margin-top:10px;
+height:15px;
+}
+
+
+
+#limageholder
+{
+width:456px;
+
+background-repeat:no-repeat;
+height:299px;
+vertical-align:middle;
+}
+#mainbodytd
+{
+height:299px;
+vertical-align:top;
+}
+#bottom
+{
+background-image:url(../images/bottomrow.jpg);
+background-repeat:no-repeat;
+vertical-align:top;
+}
+#bottom .moduletable
+{
+width:290px;
+float:left;
+margin-top:33px;
+margin-right:4px;
+margin-left:4px;
+padding:0px;
+}
+.moduletable h3,h5
+{
+background-image:url(../images/ompheader.jpg);
+background-repeat:no-repeat;
+height:32px;
+background-color:#FFFFFF;
+text-align:center;
+vertical-align:middle;
+margin:0px;
+padding:0px;
+}
+#footer
+{
+
+background-image:url(../images/footer.jpg);
+background-repeat:no-repeat;
+height:57px;
+width:900px;
+}
